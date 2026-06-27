@@ -1,0 +1,70 @@
+@import 'tailwindcss';
+
+:root {
+  --font-display: 'Orbitron', sans-serif;
+  --font-body: 'Rajdhani', sans-serif;
+}
+
+[data-theme='dark'] {
+  --bg: #050b12;
+  --surface: #0d1624;
+  --surface-muted: #111f33;
+  --text-primary: #e8f4ff;
+  --text-secondary: #8fb3d9;
+  --accent: #97ce4c;
+  --border: #1f3552;
+  --glow: rgba(151, 206, 76, 0.35);
+}
+
+[data-theme='light'] {
+  --bg: #eef4fb;
+  --surface: #ffffff;
+  --surface-muted: #f3f7fc;
+  --text-primary: #0b1a2b;
+  --text-secondary: #4a627d;
+  --accent: #5f9c1f;
+  --border: #c8d8ea;
+  --glow: rgba(95, 156, 31, 0.25);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--font-body);
+  background: var(--bg);
+  color: var(--text-primary);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.portal-bg {
+  background:
+    radial-gradient(circle at 15% 20%, rgba(151, 206, 76, 0.12), transparent 35%),
+    radial-gradient(circle at 85% 10%, rgba(67, 217, 255, 0.1), transparent 30%),
+    radial-gradient(circle at 50% 100%, rgba(151, 206, 76, 0.08), transparent 40%);
+}
+
+img {
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
